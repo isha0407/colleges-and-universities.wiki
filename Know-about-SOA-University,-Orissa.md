@@ -1,0 +1,5 @@
+Siksha O Anusandhan University - SOA University is a private-deemed university located in Bhubaneswar, Orissa. The varsity which is rated 'A' by NAAC and approved by AICTE offers a wide range of undergraduate as well as post graduate courses.
+
+One of the flagship courses of the university is B.Tech. The fees structure of B.Tech is Rs. Rs. 6,80,000 for 4 years, which is quite reasonable when it comes to comparison with other private universities.
+
+The minimum eligibility to study B.Tech at [SOA University](https://www.collegesearch.in/university/Siksha_O_Anusandhan_University_(SOA)) is that a candidate must have passed or appearing (in the year 2014) at 10+2 or equivalent examination with Physics and Mathematics as compulsory subjects alongwith one of the following subjects : Chemistry / Computer Science / Information Technology /Biotechnology / Biology / Informatics / Statistics or any other subject as approved by appropriate authority, by securing atleast 50% marks taken together in the subjects mentioned.
